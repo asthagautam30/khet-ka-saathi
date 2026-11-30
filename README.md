@@ -11,7 +11,7 @@ A multilingual, farmer-first voice diary and farm companion prototype.
 - Cautious field notes based on farmer-entered crop density and symptoms; these are prompts to seek local expert advice, not diagnoses.
 - History stored in IndexedDB on the current browser/device, with a localStorage fallback.
 - Installable PWA metadata and a service worker that caches the app shell and same-origin assets for a basic offline experience.
-- Monthly expense report with daily totals.
+- Monthly expense report with daily totals and CSV download.
 - Farmer-created reminders with browser notifications where supported; while the app is open, due reminders are checked every minute.
 - On-demand local weather using browser geolocation and the free Open-Meteo forecast API. Location is requested only after the farmer taps the weather button.
 - JSON backup download and restore for moving records between browsers/devices.
